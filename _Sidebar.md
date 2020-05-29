@@ -2,6 +2,7 @@
 
 * [Home](home)
 * [API - CRUD requests](api)
+* [Permissions](permissions)
 
 ### Mongo Collections
 
