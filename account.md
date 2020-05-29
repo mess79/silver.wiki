@@ -4,12 +4,9 @@
 ### active: {Type: Boolean, default: false}
 
 Describes whether the account has been activated or deactivated.
-```javascript
-activation: {
-  hash: String,
-  exp: Date
-}
-```
+
+### activation: { hash: String, exp: Date }
+
 Contains the unique hash and the expiry time of the hash, this is emailed to the account holder to follow the link to activate the account.  Set automatically by the application.
 ```javascript
 reset: {
