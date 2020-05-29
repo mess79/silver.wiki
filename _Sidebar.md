@@ -1,6 +1,6 @@
 ## Shortcuts
 
-* [Home](/)
+* [Home](home)
 * [API - CRUD requests](api)
 
 ### Mongo Collections
