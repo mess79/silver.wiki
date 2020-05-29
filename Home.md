@@ -5,6 +5,7 @@ Welcome to the wiki for this repo
 ## Contents of documentation
 
 * [API - CRUD requests](api)
+* [Permissions](permissions)
 
 ### Mongo Collections
 
