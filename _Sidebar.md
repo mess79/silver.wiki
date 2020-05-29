@@ -1,3 +1,3 @@
 * Links
 * d
-* [API](api.md)
+* [API](api)
