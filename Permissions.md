@@ -11,7 +11,7 @@ Processing company level:
 * manager
 * company_admin
 
-Server admin levels
+Server admin level:
 * server_admin
 * superuser
 
