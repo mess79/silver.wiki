@@ -1,6 +1,8 @@
+## Shortcuts
+
 * [API - CRUD requests](api)
 
-## Mongo Collections
+### Mongo Collections
 
 * [Account](account)
 * [Host](host)

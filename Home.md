@@ -1,8 +1,12 @@
-# Contents of documentation
+# Full Wiki
+
+Welcome to the wiki for this repro
+
+## Contents of documentation
 
 * [API - CRUD requests](api)
 
-## Mongo Collections
+### Mongo Collections
 
 * [Account](account)
 * [Host](host)
