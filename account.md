@@ -1,11 +1,8 @@
 # Collection: Account
 
-```javascript
-active: {
-  Type: Boolean,
-  default: false
-}
-```
+
+### active: {Type: Boolean, default: false}
+
 Describes whether the account has been activated or deactivated.
 ```javascript
 activation: {
@@ -102,7 +99,7 @@ Link to the host document that this account belongs to
 ```javascript
 role: String
 ```
-This dictates the level of permissons for the account holder:
+This dictates the level of permissions for the account holder:
 * client
 * client_manager
 * consultant
@@ -111,7 +108,7 @@ This dictates the level of permissons for the account holder:
 * server_admin
 * superuser
 
-# Document model
+## Document model
 
 ```javascript
 active: {
