@@ -1,6 +1,6 @@
 # Full Wiki
 
-Welcome to the wiki for this repro
+Welcome to the wiki for this repo
 
 ## Contents of documentation
 
