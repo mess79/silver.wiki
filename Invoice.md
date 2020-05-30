@@ -61,6 +61,8 @@ Reference to the order the invoice is for
 
 Details of the consultant who worked on the case.
 
+## Document model
+
 ```javascript
 invoice_number: Number,
 address: {
