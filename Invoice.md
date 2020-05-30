@@ -1,5 +1,6 @@
 # Collection: Invoice
 
+
 ### invoice_number: Number
 
 The invoice number is auto generated from the counter document

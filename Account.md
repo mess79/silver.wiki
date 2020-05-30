@@ -23,7 +23,7 @@ Contains the password salt and hash, set automatically by the server.
 
 ### csrf_hash: String
 
-Contains a unique CSRF hash, set automatcially by the server
+Contains a unique CSRF hash, set automatically by the server
 
 ### first_name: String
 
