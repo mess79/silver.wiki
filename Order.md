@@ -131,7 +131,7 @@ processes: [{
   purpose: String,
   tracking: [{
     _id: false,
-    status: String, // initiated, recieved, intention to lodge etc...
+    status: String, // initiated, received, intention to lodge etc...
     date: {
       type: Date,
       required: true,
