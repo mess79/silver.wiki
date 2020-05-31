@@ -1,5 +1,7 @@
 # Collection: Order
 
+All order details
+
 ### case_number: Number
 
 The order number is auto generated from the counter document

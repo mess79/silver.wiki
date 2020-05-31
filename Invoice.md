@@ -1,5 +1,6 @@
 # Collection: Invoice
 
+All invoices and credit notes.
 
 ### invoice_number: Number
 

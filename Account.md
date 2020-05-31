@@ -1,5 +1,6 @@
 # Collection: Account
 
+Details for accounts/log in.
 
 ### active: {Type: Boolean, default: false}
 
