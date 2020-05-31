@@ -6,36 +6,31 @@ This item describes the requirements objects that are referenced in the requirem
 
 Name of the requirement
 
-### link: String
-
-Link to an online resource (templates, online form etc)
-
-### quantity: Number
-
-This is the number of this item needed, i.e. 2 photos
-
 ### icon: String
 
 The name of the icon to use - will refer to another resource
 
 ### description: String
 
-A description of the requirement, i.e. "3.5 x 4.5 photo with a white background"
+A description of the requirement, i.e. "\#pages pages spare and \#validityMonths months left after travel" "\#" show where the variables need to be inserted.
 
 ### variable : []
 
 This is an array of specific additional items that need to be confirmed, e.g.
 
-variables: [
-"validity", "passport_empty_pages"
-]
+```javascript
+"variable":[
+  "pages","validityMonths"
+],
+"name":"Passport",
+"icon":"false",
+"description":"#pages pages spare and #validityMonths months left after travel"
+```
 
 ## Document model
 
 ```javascript
 name: String,
-link: String,
-quantity: Number,
 icon: String,
 description: String,
 variable : []
