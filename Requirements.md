@@ -10,7 +10,9 @@ This document holds the requirements for all the different services
 
 3 Letter country code e.g. CHN
 
-### category: [{\_id: false, purpose: String, requirement: [{origin : [{ type: Schema.Types.ObjectId, ref: 'requirement_item' }], \_id: false, name: String, link: String, quantity: Number, icon: String, description: String, variable: [], variableInput: {}, nationality: {exclude : Boolean, countryCodes: []}}]}]
+### category: [{\_id: false, purpose: String, requirement: [{origin : [{ type: Schema.Types.ObjectId, ref: 'requirement_item' }], \_id: false, link: String, quantity: Number, variableInput: {}, nationality: {exclude : Boolean, countryCodes: []}}]}]
+
+An array of requirements based on the service type, references the RequirementsItem document and inserts the variables into the description:
 
 ```javascript
 "country_from":"GBR",
@@ -29,14 +31,6 @@ This document holds the requirements for all the different services
         "origin":[
           {"$oid":"5c52025cfba160407062c19f"} // reference to RequirementsItem document
         ],
-        /*"variable":[
-          "pages","validityMonths"
-        ],
-        "name":"Passport",
-        "link":"false",
-        "quantity":1,
-        "icon":"false",
-        "description":"#pages pages spare and #validityMonths months left after travel",*/
         "quantity":1,
         "link":"false",
         "variableInput":{
@@ -58,12 +52,8 @@ category: [{
   requirement: [{
     origin : [{ type: Schema.Types.ObjectId, ref: 'requirement_item' }],
     _id: false,
-    name: String,
     link: String,
     quantity: Number,
-    icon: String,
-    description: String,
-    variable: [],
     variableInput: {},
     nationality: {
       exclude : Boolean,
