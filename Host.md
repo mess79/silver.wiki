@@ -1,5 +1,6 @@
 # Collection: Host
 
+This is a document to hold the information about the hosting website.
 
 ### name : String
 
