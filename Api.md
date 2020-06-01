@@ -64,7 +64,7 @@ currently the below link is not working: `/person_country`
 
 Retrieve data:
 
-`/person_country/options/country/<country i.e. china>/id/<person document id>`
+`/person_country/options/origin_country/<country i.e. china>/id/<person document id>`
 
 returns the data for the person and country
 
@@ -72,7 +72,7 @@ returns the data for the person and country
 
 Create a new person
 
-`/person_country/options/country/<country i.e. china>`
+`/person_country/options/origin_country/<country i.e. china>`
 
 returns the data for the new person and country
 
@@ -80,7 +80,7 @@ returns the data for the new person and country
 
 Update a document
 
-`/person_country/options/country/<country i.e. china>/id/<person document id>`
+`/person_country/options/origin_country/<country i.e. china>/id/<person document id>`
 
 returns the updated data for the person and country
 
