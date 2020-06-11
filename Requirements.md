@@ -1,6 +1,6 @@
 # Collection: Requirements
 
-This document holds the requirements for all the different services
+This document holds the requirements for all the different services.  This can only be edited by the server_admin or superuser.
 
 ### country_from: String
 
