@@ -15,3 +15,7 @@
 ### *Delivery methods*
 
 *need to add delivery options*
+
+### Ownership and creating
+
+*no checks are in place to see if the user can create items.*
