@@ -38,7 +38,8 @@ An array of requirements based on the service type, references the RequirementsI
           "validityMonths":6
         }
       }]
-  }]
+  }],
+"active": true
 ```
 
 ## Document model
@@ -60,5 +61,9 @@ category: [{
       countryCodes: []
     }
   }]
-}]
+}],
+active: {
+  default: true,
+  type: Boolean
+}
 ```
