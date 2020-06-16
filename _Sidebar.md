@@ -4,7 +4,7 @@
 * [API - CRUD requests](api)
 * [Permissions](permissions)
 
-### Mongo Collections
+### Mongo Schemas
 
 * [Account](account)
 * [Host](host)
