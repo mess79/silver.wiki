@@ -14,6 +14,10 @@ The name of the icon to use - will refer to another resource
 
 A description of the requirement, i.e. "\#pages pages spare and \#validityMonths months left after travel" "\#" show where the variables need to be inserted.
 
+### comment: string
+
+An internal comment, to allow us to differentiate between similar requirements, i.e. "business letter", "business letter for Nigerian visas". 
+
 ### variable : []
 
 This is an array of specific additional items that need to be confirmed, e.g.
@@ -24,6 +28,7 @@ This is an array of specific additional items that need to be confirmed, e.g.
 ],
 "name":"Passport",
 "icon":"false",
+"comment":"standard passport requirement",
 "description":"#pages pages spare and #validityMonths months left after travel"
 ```
 
@@ -33,5 +38,6 @@ This is an array of specific additional items that need to be confirmed, e.g.
 name: String,
 icon: String,
 description: String,
+comment: String,
 variable : []
 ```
