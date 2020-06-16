@@ -147,4 +147,42 @@ Deactvates an order (does not delete, deletion is not possible)
 
 An order can only be deactivated if it has not been initiated, otherwise it would need to be cancelled which would be an update request.
 
-Will return a JSON onbject or an error.
+Will return a JSON object or an error.
+
+## Invoice
+
+### URL: /invoice && /invoice/:id
+
+#### GET
+
+retrieve an order by :id <invoice number>, must be logged in as a user authorised to access the order
+
+`/invoice/<order number>`
+
+returns JSON object with data or error
+
+#### PUT
+
+Create a new order
+
+`/invoice`
+
+Must send a JSON Payload. Check the [Invoice](invoice) schema information
+
+Will return a JSON object containing the invoice details including the invoice number or an error  
+
+#### POST
+
+Update an invoice
+
+`/invoice/:id`
+
+this will update an order, expects JSON payload
+
+Returns a JSON object or an error
+
+#### DELETE
+
+Does not delete, deletion is not possible, will return a Javascript error
+
+`/invoice/:id`
